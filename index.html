@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Morgan | Web Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.6; color: #1e293b; background: #f8fafc; }
+    header { background: linear-gradient(135deg, #0f172a, #1e3a5f); color: #fff; padding: 28px 20px; text-align: center; }
+    header h1 { font-size: 2rem; letter-spacing: -0.02em; }
+    header p { color: #cbd5e1; margin-top: 4px; font-size: 1rem; }
+    nav { background: #ffffff; border-bottom: 1px solid #e2e8f0; position: sticky; top: 0; }
+    nav ul { list-style: none; display: flex; justify-content: center; gap: 28px; padding: 12px 16px; }
+    nav a { text-decoration: none; color: #334155; font-weight: 600; font-size: 0.95rem; }
+    nav a:hover { color: #2563eb; }
+    main { max-width: 960px; margin: 28px auto; padding: 0 20px; display: flex; flex-direction: column; gap: 28px; }
+    section { background: #fff; padding: 24px 28px; border-radius: 12px; border: 1px solid #e2e8f0; box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04); }
+    h2 { font-size: 1.4rem; color: #0f172a; margin-bottom: 14px; padding-bottom: 8px; border-bottom: 2px solid #e2e8f0; }
+    .about-grid { display: flex; gap: 24px; align-items: center; }
+    .avatar { width: 132px; height: 132px; border-radius: 50%; object-fit: cover; border: 3px solid #dbeafe; flex-shrink: 0; }
+    .skills-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+    .skills-list li { background: #eff6ff; color: #1d4ed8; padding: 6px 12px; border-radius: 999px; font-weight: 600; font-size: 0.86rem; border: 1px solid #bfdbfe; }
+    .projects-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { border: 1px solid #e2e8f0; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; background: #fff; }
+    .card img { width: 100%; height: 145px; object-fit: cover; display: block; border-bottom: 1px solid #e2e8f0; }
+    .card-body { padding: 14px; display: flex; flex-direction: column; flex: 1; }
+    .card h3 { font-size: 1.05rem; color: #0f172a; margin-bottom: 6px; }
+    .card p { font-size: 0.88rem; color: #475569; margin-bottom: 12px; flex: 1; }
+    .card a { color: #2563eb; text-decoration: none; font-weight: 600; font-size: 0.88rem; }
+    .card a:hover { text-decoration: underline; }
+    form { display: grid; gap: 14px; max-width: 560px; }
+    label { font-weight: 600; font-size: 0.9rem; color: #334155; display: block; margin-bottom: 4px; }
+    input, textarea { width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 8px; font: inherit; font-size: 0.95rem; }
+    input:focus, textarea:focus { outline: 2px solid #93c5fd; border-color: #2563eb; }
+    button { background: #2563eb; color: #fff; border: none; padding: 11px 22px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; cursor: pointer; width: fit-content; }
+    button:hover { background: #1d4ed8; }
+    footer { background: #0f172a; color: #cbd5e1; text-align: center; padding: 20px; margin-top: 32px; font-size: 0.9rem; }
+    footer a { color: #93c5fd; text-decoration: none; }
+    @media (max-width: 720px) { .about-grid { flex-direction: column; text-align: center; } .projects-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Alex Morgan</h1>
+    <p>Aspiring Front-End Web Developer</p>
+  </header>
+
+  <nav aria-label="Primary Navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <img class="avatar" src="images/profile.jpg" alt="Portrait illustration of Alex Morgan working on a laptop at a desk">
+        <p>
+          Hello! I am a web development student passionate about building clean, accessible, and responsive websites.
+          I enjoy turning ideas into structured web pages using semantic HTML and modern CSS, and I am continuously
+          learning JavaScript to make interactive user experiences.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>Semantic HTML5</li>
+        <li>CSS3 &amp; Flexbox</li>
+        <li>CSS Grid Layouts</li>
+        <li>Responsive Design</li>
+        <li>Web Accessibility (ARIA)</li>
+        <li>Git &amp; VS Code</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="card">
+          <img src="images/weather.jpg" alt="Preview of the Weather Dashboard web application interface">
+          <div class="card-body">
+            <h3>Weather Dashboard</h3>
+            <p>A clean dashboard displaying current conditions, humidity, and a 5-day temperature forecast using accessible cards.</p>
+            <a href="#contact">Request Demo &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/tasks.jpg" alt="Preview of the Task Flow Kanban board web application">
+          <div class="card-body">
+            <h3>Task Flow Board</h3>
+            <p>A minimalist Kanban-style organizer designed to group daily goals into To Do, In Progress, and Completed columns.</p>
+            <a href="#contact">Request Demo &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/recipes.jpg" alt="Preview of the Recipe Finder grid web application showing meal cards">
+          <div class="card-body">
+            <h3>Recipe Finder</h3>
+            <p>A responsive recipe gallery featuring quick weeknight meals with preparation times, tags, and structured ingredient lists.</p>
+            <a href="#contact">Request Demo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" required>
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Morgan &middot; Built with semantic HTML5 &middot; Learned from <a href="https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics" target="_blank" rel="noopener">MDN HTML Basics</a></p>
+  </footer>
+</body>
+</html>
